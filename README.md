@@ -2,7 +2,7 @@
 
 Interactive Excel dashboard built as a practice project on sample retail sales data (2025–2026).
 
-![Dashboard](dashboard.png)
+![Dashboard](dashboard.PNG)
 
 ## What I did
 - Data cleaning (duplicates, blanks, extra spaces, text dates)
